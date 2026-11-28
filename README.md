@@ -7,11 +7,11 @@ This repository implements the existing QSL encrypted-object service: upload ses
 > [!WARNING]
 > Not independently audited or production-ready. The runtime uses one node and one local storage root; it does not establish high availability or public deployment safety.
 
-## How this fits the QSL/KP direction
+## How this service fits the messaging research
 
-The project intends to explore QSL end-to-end encrypted exchange over **Katzenpost (KP)**. This repository remains the separate encrypted-object service described below. Proposed file flows in the interface mockup do not establish working desktop attachments, a KP file-transfer implementation or replacement of this service.
+This service stores encrypted file parts under its own capability and recovery contracts. QSL’s planned **Katzenpost/Pigeonhole (KP)** experiment concerns message exchange. Katzenpost mixes traffic and Pigeonhole provides encrypted message storage and retrieval. Desktop file delivery remains a separate design and integration task.
 
-Read the [November 2026 project update](https://github.com/QuantumShieldLabs/qsl-protocol/blob/main/docs/public/PROJECT_STATUS_2026-11.md) for current progress and the boundary between development candidates, public source and plans.
+For a first review, read the [durability and recovery contract](docs/NA-0009_durability_recovery_contract.md). It distinguishes a graceful restart on the same storage root from recovery after a power failure. Those differences matter when interpreting the prototype's file controls. [Project status](https://quantumshieldlabs.org/progress/) · [Desktop interface study](https://quantumshieldlabs.org/preview/)
 
 ## Scope
 
