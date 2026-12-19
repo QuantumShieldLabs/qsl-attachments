@@ -2,6 +2,8 @@
 
 Begin with the [overview](README.md), then select the evidence relevant to your question.
 
+For new work, follow the [contribution guide](CONTRIBUTING.md). The [task record](NEXT_ACTIONS.md) describes the completed service work. Its queue labels are historical.
+
 | Question | Document |
 |---|---|
 | Who is authorized? | [Authentication and authorization](docs/NA-0007_authn_authz_policy_subject_contract.md) |
