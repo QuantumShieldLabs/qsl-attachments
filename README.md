@@ -41,7 +41,13 @@ Capabilities authorize specific resources. They are not general account credenti
 
 ## Inspect the implementation
 
-Follow [START_HERE.md](START_HERE.md) for the service contracts, existing runbook and evidence. The [CI workflow](.github/workflows/rust.yml) records the local Rust build/test commands. Evidence applies to its named workload and configuration; it is not a production certificate.
+Start with the [service contracts and runbook](START_HERE.md). To run the service tests with the committed dependency versions, use the same command as [CI](.github/workflows/rust.yml) from the repository root.
+
+```sh
+cargo test --locked
+```
+
+These tests cover the encrypted-object service. Desktop file messaging and the proposed inline-file design require separate evidence. Each result applies to the tested workload and configuration.
 
 ## Contribute
 
